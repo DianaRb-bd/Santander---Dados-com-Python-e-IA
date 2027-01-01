@@ -1,1 +1,5 @@
-
+cd "C:\Users\Patrik Augusto\OneDrive\Área de Trabalho\SANTANDER - DADOS COM PYTHON E IA\MÓDULO 9 - Projeto Final_Solução Inteligente com Agentes de IA\Projeto Final"
+git status
+git add pyproject.toml src/ data/sales.csv data_processed/sales_clean.csv
+git commit -m "Adiciona pipeline ETL e métricas do datapilot"
+git push
